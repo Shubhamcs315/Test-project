@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="DemoSuite1">
+    <test name="DemoTests1">
+        <classes>
+            <class name="org.example.newTest"></class>
+            <class name="org.example.Test1"></class>
+        </classes>
+    </test>
+</suite>
